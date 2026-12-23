@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-label="Illustration neutre d'un terrain de sport">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#527e68"/>
+      <stop offset="1" stop-color="#153b30"/>
+    </linearGradient>
+    <linearGradient id="field" x2="0" y2="1">
+      <stop stop-color="#2b7958"/>
+      <stop offset="1" stop-color="#0b392c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#sky)"/>
+  <path d="M0 365 1600 295v405H0z" fill="url(#field)"/>
+  <path d="m0 470 1600-80M0 650l1600-80M250 348l-50 352m1150-402 65 402" fill="none" stroke="#e8f4dc" stroke-opacity=".42" stroke-width="5"/>
+  <path d="m610 700 45-340m330 325-42-340m-402 185 830-38" fill="none" stroke="#e8f4dc" stroke-opacity=".48" stroke-width="4"/>
+  <ellipse cx="800" cy="500" rx="155" ry="62" fill="none" stroke="#e8f4dc" stroke-opacity=".42" stroke-width="4" transform="rotate(-3 800 500)"/>
+  <g fill="#e1eeae" fill-opacity=".72">
+    <circle cx="1300" cy="120" r="3"/><circle cx="1370" cy="175" r="2"/><circle cx="270" cy="130" r="3"/>
+  </g>
+</svg>
